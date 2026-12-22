@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipeline Shorts</title>
+<meta name="description" content="Pipeline Shorts : outil de montage de vidéos courtes verticales, sous-titrées, envoyées en brouillon sur TikTok et YouTube après validation.">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="./"><img src="icon.png" alt="">Pipeline Shorts</a>
+  <nav>
+    <a href="#fonctionnement">Fonctionnement</a>
+    <a href="#tiktok">TikTok</a>
+    <a href="#donnees">Données</a>
+    <a href="#contact">Contact</a>
+    <a href="privacy.html">Confidentialité</a>
+    <a href="terms.html">Conditions</a>
+  </nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <img src="icon.png" alt="Icône de Pipeline Shorts">
+  <div>
+    <h1>Des vidéos courtes prêtes à publier, relues par un humain</h1>
+    <p>Pipeline Shorts prépare des montages verticaux sous-titrés et les dépose en brouillon sur TikTok et YouTube.
+      Rien n'est publié sans que l'auteur l'ait regardé et validé.</p>
+  </div>
+</div></div>
+
+<main class="wrap">
+  <section id="fonctionnement">
+    <h2>Fonctionnement</h2>
+    <p>Pipeline Shorts est un logiciel qui tourne sur l'ordinateur de son auteur. Il n'y a ni compte à créer ni page de connexion :
+      l'outil est piloté depuis un tableau de bord local.</p>
+    <ol class="steps">
+      <li><b>Repérage</b>Il cherche des vidéos populaires en français sur un thème choisi, ou part d'une vidéo précise.</li>
+      <li><b>Sélection</b>Il choisit un passage de 20 à 55 secondes à partir de la transcription et des moments les plus revus.</li>
+      <li><b>Montage</b>Il recadre en vertical 9:16, ajoute un titre et des sous-titres mot à mot, et crée une miniature.</li>
+      <li><b>Validation</b>L'auteur regarde chaque clip, le retouche ou le rejette. Seuls les clips approuvés sont envoyés.</li>
+    </ol>
+    <p>L'outil peut aussi générer des animations « satisfaisantes » de billes (simulation physique), entièrement créées par le logiciel.</p>
+  </section>
+
+  <section id="tiktok">
+    <h2>Utilisation de TikTok</h2>
+    <p>Pipeline Shorts se connecte au compte TikTok de son auteur avec TikTok Login Kit, puis utilise la Content Posting API en mode
+      <b>brouillon</b> : la vidéo arrive dans la boîte de réception de l'application TikTok, où l'auteur ajoute sa légende et
+      la publie lui-même. L'outil ne publie jamais directement.</p>
+    <table>
+      <tr><th>Autorisation</th><th>Utilisation</th></tr>
+      <tr><td><code>user.info.basic</code></td><td>Afficher le compte connecté dans le tableau de bord.</td></tr>
+      <tr><td><code>video.upload</code></td><td>Envoyer un clip approuvé en brouillon dans la boîte de réception TikTok.</td></tr>
+      <tr><td><code>video.list</code></td><td>Lire les vues, likes, commentaires et partages des vidéos publiées, pour suivre leurs performances.</td></tr>
+    </table>
+    <p>L'accès peut être retiré à tout moment dans les paramètres du compte TikTok (Sécurité → Applications et services).</p>
+  </section>
+
+  <section id="donnees">
+    <h2>Données</h2>
+    <p>Les jetons d'accès et les statistiques restent sur l'ordinateur de l'auteur. Ils ne sont ni vendus, ni partagés, ni envoyés
+      à un serveur tiers. Les détails sont dans la <a href="privacy.html">politique de confidentialité</a> et les
+      <a href="terms.html">conditions d'utilisation</a>.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Pour toute question ou demande au sujet de Pipeline Shorts ou de vos données, ouvrez un ticket sur
+      <a href="https://github.com/enzomain/pipeline-shorts/issues">github.com/enzomain/pipeline-shorts</a>.</p>
+  </section>
+
+  <section id="english" lang="en">
+    <h2>In English</h2>
+    <p>Pipeline Shorts is a desktop tool that prepares short vertical videos (9:16, with word-by-word subtitles) and, once its author
+      has reviewed and approved each clip, sends it to TikTok as a <b>draft</b> through Login Kit and the Content Posting API
+      (<code>video.upload</code>). The author finishes and posts the video in the TikTok app; nothing is posted automatically.
+      <code>video.list</code> is used to read the statistics of published videos, and <code>user.info.basic</code> to show the
+      connected account. Tokens and statistics are stored only on the author's computer.
+      See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <a href="privacy.html">Politique de confidentialité</a>
+  <a href="terms.html">Conditions d'utilisation</a>
+  <a href="#contact">Contact</a>
+  <span class="copy">© 2026 Pipeline Shorts</span>
+</div></footer>
+</body>
+</html>
